@@ -1,6 +1,6 @@
 # SOC Alert Triage Lab
 
-This is one of my first SOC practice projects. I used two fictional alerts to practice how I would review an alert, figure out what information is missing, decide on a severity, and document whether I would escalate it.
+A structured security operations exercise using two fictional alerts to evaluate evidence, identify missing context, assess severity and document escalation decisions.
 
 The scenarios are simulated and do not contain any company or production data.
 
@@ -72,3 +72,7 @@ I also learned that escalation does not automatically mean an incident is confir
 
 **Enriketa Hoxha**  
 Cybersecurity | SOC & Incident Response
+
+## Case documentation standard
+
+Each case records the trigger, affected entity, available evidence, missing context, severity, disposition and escalation rationale. Repeated failed authentication does not establish successful compromise; a suspicious email does not establish credential exposure without evidence of interaction. These fictional cases demonstrate structured triage rather than production incident response.
